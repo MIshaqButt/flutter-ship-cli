@@ -1,0 +1,28 @@
+{
+  "name": "flutter-ship-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI automating Flutter pre-release store audits (Play Store & App Store 2026 compliance), pubspec version/build bumping, and conventional-commit changelog generation.",
+  "type": "module",
+  "bin": {
+    "flutter-ship": "src/cli.mjs",
+    "flutter-ship-cli": "src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "flutter",
+    "cli",
+    "app-store",
+    "google-play",
+    "release-automation",
+    "changelog",
+    "devops",
+    "mobile"
+  ],
+  "author": "Muhammad Ishaq Butt <ishaq.info1@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
